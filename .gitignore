@@ -1,14 +1,13 @@
-# ==============================
-# Java
-# ==============================
-
+# Java build output
 *.class
 *.jar
 *.war
 *.ear
-
-# Maven
 target/
+build/
+out/
+
+# Maven generated files
 pom.xml.tag
 pom.xml.releaseBackup
 pom.xml.versionsBackup
@@ -18,90 +17,45 @@ release.properties
 
 # Gradle
 .gradle/
-build/
 
-# ==============================
-# IDEs
-# ==============================
-
+# IDEs and editors
 .idea/
 *.iml
 *.ipr
 *.iws
-
 .vscode/
 .project
 .classpath
 .settings/
 
-# ==============================
-# Operating System
-# ==============================
-
+# Operating systems
 .DS_Store
 Thumbs.db
 desktop.ini
 
-# ==============================
-# Logs
-# ==============================
-
+# Logs and diagnostics
 *.log
 logs/
+*.hprof
+hs_err_pid*
+replay_pid*
 
-# ==============================
-# Environment / Secrets
-# ==============================
-
+# Secrets and local configuration
 .env
 .env.*
 !.env.example
-
+application-local.yml
+application-local.yaml
+application-local.properties
 *.pem
 *.key
 *.p12
 *.jks
 
-# ==============================
-# Temporary files
-# ==============================
-
-*.tmp
-*.temp
-*.swp
-*.swo
-
-# ==============================
-# Test / Coverage
-# ==============================
-
+# Test and coverage output
 coverage/
 jacoco/
 *.exec
 
-# ==============================
-# Docker
-# ==============================
-
+# Docker local data
 docker-data/
-
-# ==============================
-# Local configuration
-# ==============================
-
-application-local.yml
-application-local.yaml
-application-local.properties
-# ==============================
-# JVM diagnostics (heap/thread dumps, crash logs)
-# ==============================
-
-*.hprof
-hs_err_pid*
-replay_pid*
-
-# IntelliJ default output folder
-out/
-
-# Keep the Maven Wrapper jar
-!.mvn/wrapper/maven-wrapper.jar

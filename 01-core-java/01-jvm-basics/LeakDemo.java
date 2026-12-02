@@ -15,6 +15,8 @@ public class LeakDemo {
 
         CACHE.add(person);
 
+        System.out.println(CACHE.toString());
+
         System.out.println("Cache size after adding person: " + CACHE.size());
 
         person = null;

@@ -1,138 +1,106 @@
-\# Java Backend Engineer Lab
+# Java Backend Engineer Lab
 
+A hands-on engineering portfolio focused on Java backend fundamentals and the gradual implementation of enterprise backend capabilities.
 
+> **Project status:** The current repository contains completed Java fundamentals and object-oriented programming exercises. The remaining modules are part of the planned roadmap and will be added as they are implemented and verified.
 
-A practical engineering laboratory for developing Senior Java Backend and Event Streaming skills.
+## Current implementation
 
+### 01 — Core Java
 
+- JVM, stack and heap demonstrations
+- Object references and pass-by-value
+- Garbage-collection reachability concepts
+- A simple memory-retention example
+- Stack overflow demonstration
 
-\## Objectives
+### 02 — Object-Oriented Programming
 
+- Encapsulation with a `BankAccount` example
+- Inheritance, abstraction and runtime polymorphism
+- Payment-method examples: card, bank transfer and wallet
+- A standalone validation test harness covering nine invalid-input and transaction scenarios
 
+## Technology direction
 
-This repository contains hands-on exercises covering:
+The learning roadmap targets:
 
+- Java 21
+- Spring Boot
+- REST APIs
+- PostgreSQL and Redis
+- Apache Kafka and event-driven architecture
+- JUnit 5, Mockito and Cucumber
+- Docker and Kubernetes
+- CI/CD, observability and application security
+- System design
 
+These technologies are **planned learning and implementation areas**, not claims that every component is already present in this repository.
 
-\- Modern Java
-
-\- JVM fundamentals
-
-\- Concurrency
-
-\- Spring Boot
-
-\- REST APIs
-
-\- Databases
-
-\- Redis
-
-\- Apache Kafka
-
-\- Event-driven architecture
-
-\- Testing and TDD
-
-\- Docker
-
-\- CI/CD
-
-\- Observability
-
-\- Security
-
-\- Kubernetes
-
-\- System design
-
-
-
-\## Technology Stack
-
-
-
-\- Java 21
-
-\- Spring Boot
-
-\- Maven
-
-\- PostgreSQL
-
-\- Redis
-
-\- Apache Kafka
-
-\- Docker
-
-\- Kubernetes
-
-\- Git
-
-\- GitHub
-
-
-
-\## Learning Method
-
-
-
-Each module follows the same engineering workflow:
-
-
-
-1\. Learn
-
-2\. Code
-
-3\. Test
-
-4\. Break and debug
-
-5\. Document
-
-6\. Explain
-
-7\. Commit
-
-8\. Push to GitHub
-
-
-
-\## Project Structure
-
-
+## Repository structure
 
 ```text
+.
+├── 01-core-java/
+│   ├── 01-jvm-basics/
+│   └── 02-oop/
+├── 02-concurrency/       # planned
+├── 03-spring/            # planned
+├── 04-rest-api/          # planned
+├── 05-database/          # planned
+├── 06-kafka/             # planned
+├── 07-event-driven/      # planned
+├── 08-testing/           # planned
+├── 09-observability/     # planned
+├── 10-docker/            # planned
+├── 11-gitlab-ci/         # planned
+├── 12-kubernetes/        # planned
+├── 13-security/          # planned
+├── 14-system-design/     # planned
+└── capstone-project/     # planned
+```
 
-01-core-java
+## Run the current OOP exercises
 
-02-concurrency
+Requirements: a Java JDK installed and available on your `PATH`.
 
-03-spring
+Open a terminal in `01-core-java/02-oop` and run:
 
-04-rest-api
+```bash
+javac EncapsulationDemo.java OopPillarsDemo.java BankAccountValidationTest.java
+java EncapsulationDemo
+java OopPillarsDemo
+java BankAccountValidationTest
+```
 
-05-database
+The validation harness currently checks nine scenarios, including null, zero and negative amounts and insufficient funds. It is a plain Java test harness, not yet a JUnit test suite.
 
-06-kafka
+## Engineering workflow
 
-07-event-driven
+Each module should follow this workflow:
 
-08-testing
+1. Understand the concept and its trade-offs.
+2. Implement a focused example.
+3. Compile and run it.
+4. Add automated tests where appropriate.
+5. Document decisions, edge cases and results.
+6. Explain the implementation in clear technical English.
+7. Commit a small, meaningful change.
 
-09-observability
+## Roadmap
 
-10-docker
+- [x] JVM and memory fundamentals exercises
+- [x] OOP and payment-method examples
+- [x] Bank account validation scenarios
+- [ ] Standardise the project with Maven and a consistent package structure
+- [ ] Replace the standalone test harness with JUnit 5 tests
+- [ ] Implement concurrency examples
+- [ ] Build a Spring Boot REST service
+- [ ] Add persistence with PostgreSQL
+- [ ] Add Kafka-based event processing
+- [ ] Add security, observability and containerisation
+- [ ] Deliver a documented fintech capstone
 
-11-gitlab-ci
+## Scope and accuracy
 
-12-kubernetes
-
-13-security
-
-14-system-design
-
-capstone-project
-
+This repository is an evolving practical portfolio. Features will be marked complete only after code, tests and documentation are present and verified. No production deployment, client delivery or performance metric is claimed by this repository.
